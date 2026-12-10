@@ -1,0 +1,67 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "tubo musical",
+      "intents": [
+        {
+          "name": "TocarIntent",
+          "slots": [{ "name": "busca", "type": "AMAZON.SearchQuery" }],
+          "samples": [
+            "tocar {busca}",
+            "toca {busca}",
+            "toque {busca}",
+            "tocar a música {busca}",
+            "toca a música {busca}",
+            "tocar música de {busca}",
+            "tocar músicas de {busca}",
+            "tocar músicas do {busca}",
+            "tocar músicas da {busca}",
+            "coloca {busca}",
+            "colocar {busca}",
+            "coloque {busca}",
+            "bota {busca}",
+            "botar {busca}",
+            "põe {busca}",
+            "ouvir {busca}",
+            "quero ouvir {busca}",
+            "reproduzir {busca}",
+            "reproduz {busca}",
+            "procurar {busca}",
+            "buscar {busca}"
+          ]
+        },
+        {
+          "name": "PlaylistIntent",
+          "slots": [{ "name": "busca", "type": "AMAZON.SearchQuery" }],
+          "samples": [
+            "tocar a playlist {busca}",
+            "toca a playlist {busca}",
+            "tocar playlist {busca}",
+            "toca playlist {busca}",
+            "coloca a playlist {busca}",
+            "bota a playlist {busca}",
+            "ouvir a playlist {busca}",
+            "quero ouvir a playlist {busca}",
+            "reproduzir a playlist {busca}"
+          ]
+        },
+        { "name": "AMAZON.PauseIntent", "samples": [] },
+        { "name": "AMAZON.ResumeIntent", "samples": [] },
+        { "name": "AMAZON.NextIntent", "samples": [] },
+        { "name": "AMAZON.PreviousIntent", "samples": [] },
+        { "name": "AMAZON.StartOverIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.LoopOnIntent", "samples": [] },
+        { "name": "AMAZON.LoopOffIntent", "samples": [] },
+        { "name": "AMAZON.ShuffleOnIntent", "samples": [] },
+        { "name": "AMAZON.ShuffleOffIntent", "samples": [] },
+        { "name": "AMAZON.RepeatIntent", "samples": [] }
+      ],
+      "types": []
+    }
+  }
+}

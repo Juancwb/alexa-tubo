@@ -1,0 +1,5 @@
+flask
+requests
+ytmusicapi
+yt-dlp
+yt-dlp-ejs
